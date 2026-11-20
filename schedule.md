@@ -248,6 +248,16 @@ wide: true
     </button>
     <div class="chapters">
       <div class="chapter">
+        <ul class="file-list">
+          <li>
+            <a class="download-name" href="{{ '/assets/practicals/07-peer-review/RULLMR_Peer_review_homework.pdf' | relative_url }}">Homework</a>
+            <span class="download-meta">PDF</span>
+          </li>
+          <li>
+            <a class="download-name" href="{{ '/assets/practicals/07-peer-review/07_Peer_review_RULLMR_SLIDES.pdf' | relative_url }}">Slides</a>
+            <span class="download-meta">PDF</span>
+          </li>
+        </ul>
       </div>
     </div>
   </div>
@@ -261,7 +271,12 @@ wide: true
     </button>
     <div class="chapters">
       <div class="chapter">
-        <p> </p>
+        <ul class="file-list">
+          <li>
+            <a class="download-name" href="{{ '/assets/practicals/08-grant-writing/RULLMR_Grant_writing_homework_25_November_2026.pdf' | relative_url }}">Homework</a>
+            <span class="download-meta">PDF</span>
+          </li>
+        </ul>
       </div>
     </div>
   </div>
