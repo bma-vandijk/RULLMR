@@ -276,6 +276,14 @@ wide: true
             <a class="download-name" href="{{ '/assets/practicals/08-grant-writing/RULLMR_Grant_writing_homework_25_November_2026.pdf' | relative_url }}">Homework</a>
             <span class="download-meta">PDF</span>
           </li>
+          <li>
+            <a class="download-name" href="{{ '/assets/practicals/08-grant-writing/08_Grant_writing_RULLMR.pdf' | relative_url }}">Slides</a>
+            <span class="download-meta">PDF</span>
+          </li>
+          <li>
+            <a class="download-name" href="{{ '/assets/practicals/08-grant-writing/RULLMR_Final_Assignment.pdf' | relative_url }}">Final assignment </a>
+            <span class="download-meta">PDF</span>
+          </li>
         </ul>
       </div>
     </div>
